@@ -1,6 +1,6 @@
 # Hi, I'm Prashant
 
-I'm a Senior QE & Automation Governance Architect at ANZ in Melbourne, where I'm also product owner for a test automation product. I've spent 20 years in software testing and quality engineering, mostly in banking and payments, including time at Accenture, Microsoft and Tech Mahindra.
+I'm a Senior QE & Automation Governance Architect at ANZ in Melbourne, where I lead quality engineering and automation at ANZ in Melbourne,As product owner,for a test automation product. I've spent 20 years in software testing and quality engineering, mostly in banking and payments, including time at Accenture, Microsoft and Tech Mahindra.
 
 My work is about making automation something teams can rely on: clear entry and exit criteria, reporting people use, and frameworks that serve more than one team. In 2022 I won an internal award for an AI assistant I built to support testing.
 
