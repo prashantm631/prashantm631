@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Prashant
 
-<!--
-**prashantm631/prashantm631** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Senior QE & Automation Governance Architect at ANZ in Melbourne, where I'm also product owner for a test automation product. I've spent 20 years in software testing and quality engineering, mostly in banking and payments, including time at Accenture, Microsoft and Tech Mahindra.
 
-Here are some ideas to get you started:
+My work is about making automation something teams can rely on: clear entry and exit criteria, reporting people use, and frameworks that serve more than one team. In 2022 I won an internal award for an AI assistant I built to support testing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm building
+
+Outside work, I build:
+
+- **Mobile apps**: practical Android tools for everyday driving, work and money.
+- **Games**: simple, family-friendly mobile games, many inspired by childhood playground classics.
+- **Shopping and household tools**: apps that help families plan, compare and save.
+- **Accessible design**: apps with large text, plain language and support for many languages.
+- **Privacy-first software**: where possible, data stays on your own device.
+
+These are in private repos for now. Happy to talk through any of them.
+
+### Certifications
+
+AI Product Manager (RMIT) · Certified ScrumMaster · ISTQB · Tosca
+
+### Get in touch
+
+[LinkedIn](https://au.linkedin.com/in/prashantm631)
